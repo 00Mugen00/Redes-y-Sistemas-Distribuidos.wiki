@@ -1,0 +1,1 @@
+Tiempo de espera de entre tramas distribuido.

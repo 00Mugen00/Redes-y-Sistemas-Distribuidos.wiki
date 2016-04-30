@@ -2,7 +2,7 @@
 - TDM    
 - FDM   
 • Dinámica permiten responder a solicitudes inmediatas    
-- Round Robin    
+   - Round Robin    
 Cada equipo tiene la posibilidad de transmitir. El equipo decide si aceptarla o no.     
 Si lo acepta, transmite y el resto espera a su turno. Cuando acaba, pasa el turno a
 otro.     

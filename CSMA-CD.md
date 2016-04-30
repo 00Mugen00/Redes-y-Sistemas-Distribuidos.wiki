@@ -1,4 +1,5 @@
-Basado en CSMA 1-persistente.
+Basado en CSMA 1-persistente.      
+
 Cuando se detecta que ha habido una colisión, el equipo detector envía una señal de
 interferencia y los equipos emisores esperan un tiempo aleatorio para volver a empezar.
 El tiempo de espera después de una colisión se va incrementando por cada reintento.

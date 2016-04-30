@@ -1,0 +1,1 @@
+Tiempo que tarda un paquete en ir y volver. RTT = 2·(Ttrans + Tprop) + Tproc 

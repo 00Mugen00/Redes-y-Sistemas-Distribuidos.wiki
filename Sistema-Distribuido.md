@@ -1,0 +1,2 @@
+Es un sistema que ofrece visión de tener una sola máquina, donde los recursos físicos (distintos ordenadores, el hardware, su ubicación...) es tranparente al usuario.
+Es un Sistema que ofrece un punto de vista relacionado a los procesos software.

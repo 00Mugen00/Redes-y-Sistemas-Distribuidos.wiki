@@ -1,0 +1,2 @@
+Una Red de Ordenadores es un conjunto de dispositivos interconectados entre si a través de algún medio de transmision. Su proposito es el de compartir información y servicios entre todos los equipos.
+Es un sistema que ofrece un punto de vista de infraestructura de comunicaciones.

@@ -1,0 +1,1 @@
+Tiempo medio que tarda un paquete en ir de origen a destino. Lat = Ttrans + Tprop 

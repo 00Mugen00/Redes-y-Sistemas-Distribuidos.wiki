@@ -1,0 +1,1 @@
+Tiempo de espera corto de entre tramas.

@@ -1,0 +1,1 @@
+La aplicaciones distribuidas son aplicaciones que se ejecutan en los nodos de la red (los distintos equipos de la red) y se comunican entre ellas mediante intercambio de mensajes. Servidores web, email, VoIP, juegos,...son ejemplos de ellos.

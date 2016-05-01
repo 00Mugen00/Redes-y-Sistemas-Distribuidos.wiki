@@ -1,0 +1,4 @@
+Encaminamiento de tipo [dinámico](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-dinánico).
+
+Intenta buscar el menor camino conociendo la topología de la red. Cada nodo envía, por inundación, el estado de sus enlaces (interfaces), llamado LSP, y cuando todos estos paquetes LSP llegan a cada uno de los routers, éstos se pueden hacer una idea de como es la red y calculan los caminos más cortos basado en saltos. Si un LSP es mas viejo que el que tiene almacenado un nodo, éste se descarta (evita que los paquetes circulen infinitamente).
+Estos mensajes se envían cada cierto tiempo o cuando ha habido un cambio en la topología de la red.

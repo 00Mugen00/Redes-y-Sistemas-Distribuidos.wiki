@@ -1,0 +1,3 @@
+El encaminamiento que se produce dentro de un **Sistema Autónomo**. Éste usa un protocolo (o varios) a elección de la autoridad de dicho SA. Es transparente al resto de SA.
+
+Los algoritmos están basados en el [Vector Distancia](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-basado-en-vector-distancia) o [Estado Enlace](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-basado-en-el-estado-del-enlace).

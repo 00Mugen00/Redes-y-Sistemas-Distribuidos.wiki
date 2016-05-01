@@ -1,0 +1,1 @@
+Grandes redes que conectan a las redes LAN o a dispositivos moviles localizados por la zona con internet. Cubren una ciudad y alrededores (o el camPOOO). Ejemplo: WiMax

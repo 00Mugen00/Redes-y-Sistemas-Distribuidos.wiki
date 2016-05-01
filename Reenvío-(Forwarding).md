@@ -1,0 +1,1 @@
+Acción que toman los encaminadores (*routers*), al recibir un paquete lo mueven a la salida apropiada del aparato.

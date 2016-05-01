@@ -1,0 +1,5 @@
+Normalmente las subredes se pueden dividir a su vez en otras subredes de menor tamaño, o (en otro caso) sobre una clase de IPs, solo se necesita un rango más pequeño. Cambiando las máscaras de red preestablecidas puedes aprovechar más las direcciones IP por subred.
+El encaminamiento CIDR (_Classless InterDomain Routing_) es el que permite que se pueda hacer lo anterior. Este esquema elimina las clases de direcciones IP y las redes se restringen por máscaras explícitas. El número de direcciones IP en un bloque debe ser potencia de 2. Una IP de este tipo seria `x.y.z.t/n` (n _es la máscara de red en número_).
+
+^ Ir a [Subredes](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Subredes)
+\< Anterior sección [Máscara de red](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Máscara-de-red)

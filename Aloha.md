@@ -1,0 +1,1 @@
+Es considerado por muchos como la primera red que permitía que un nodo enviara informacion En cualquier instante. Problema: Si dos nodos envian informacion en el mismo instante sus mensajes van a colisionar. Solucion: CSMA.

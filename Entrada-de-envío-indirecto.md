@@ -1,0 +1,3 @@
+Cuando en la tabla hay una entrada cuyo siguiente salto es un nodo, ya sea con un nombre o una dirección IP, estamos en el caso de envío indirecto (_segunda entrada_). Esto indica que el datagrama recibido que va a a dicha red tiene que pasar por al menos un router más para llegar a su destino (este router y el destino están en distintas redes). El datagrama se realiza a través de entrega directa al otro router, ya que ambos si que están conectados en la misma red.
+
+^ Ir a [Encaminamiento](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-con-datagramas)

@@ -1,0 +1,1 @@
+Red que comunica el mundo entero, países o ciudades. Necesitan infraestructuras para conectar cada red WAN con el resto (conmutadores y encaminadores). Por ahora solo existe uno destacable: INTERNET.

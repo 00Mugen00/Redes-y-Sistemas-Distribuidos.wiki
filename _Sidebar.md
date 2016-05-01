@@ -1,10 +1,12 @@
+# ¡Bienvenidos a la Wiki de Redes y Sistemas Distribuidos!
+
 ## Tema 1
 ### Conceptos y Temas de comunicaciones
 * [Red de ordenadores](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Red-de-Ordenadores)
 * [Sistema Distribuido](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Sistema-Distribuido)
 * [Aplicaciones distribuidas / servicios](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Aplicaciones-Distribuidas)
 * [Nodo](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Nodo)
-* [Tipo de enlaces](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Tipo-de-enlaces)
+* [Tipos de enlaces](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Tipos-de-Enlaces)
 * [Modos de comunicación](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Modos-de-comunicacion)
 * [Conmutación](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Conmutacion)
 * [Ancho de banda (analógica)][1]

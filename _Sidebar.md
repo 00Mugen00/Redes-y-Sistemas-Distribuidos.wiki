@@ -1,5 +1,3 @@
-# ¡Bienvenidos a la Wiki de Redes y Sistemas Distribuidos!
-
 ## Tema 1
 ### Conceptos y Temas de comunicaciones
 * [Red de ordenadores](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Red-de-Ordenadores)
@@ -42,6 +40,7 @@
 * [Detección de errores: Bit de paridad](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Deteccion-de-errores:-Bit-de-paridad)
 * [Detección de errores: Checksum](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Deteccion-de-errores:-Checksum)
 * [Cyclic Redundancy Check (CRC)][10]
+* [Unidad máxima de transmisión (MTU)](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/MTU)
 
 ### Redes de acceso múltiple
 * [Protocolo de control de acceso al medio (MAC)](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/MAC)

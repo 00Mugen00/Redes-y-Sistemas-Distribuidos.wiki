@@ -1,0 +1,1 @@
+Se denomina Datagrama a la parte de una trama que incluye la cabecera de IP y sus datos encapsulados en él.

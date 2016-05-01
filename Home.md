@@ -64,6 +64,7 @@
 * [Dirección MAC en la cabecera Ethernet II](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Dirección-MAC-en-la-cabecera-Ethernet)
 
 ### Redes inalámbricas (WiFi IEEE 802.11)
+* [Protocolo ALOHA](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Aloha)
 * [Redes inalámbricas (WiFi IEEE 802.11)][13]
 * [BSS (Basic Service Set)][14]
 * [ESS (Extended Service Set)][15]
@@ -96,6 +97,7 @@
 * [Cabecera IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Cabecera-IPv4)
 * [Datagrama IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Datagrama-IPv4)
 * [Fragmentación y reensamblado de datagramas](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Fragmentación-y-reensamblado-de-datagramas)
+* [Direcciones IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Direcciones-IPv4)
 * [Clases de direcciones IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Clases-de-direcciones-IPv4)
 * [Subredes](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Subredes)
   * [Máscara de red](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Máscara-de-red)

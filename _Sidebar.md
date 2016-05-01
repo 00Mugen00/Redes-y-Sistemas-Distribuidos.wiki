@@ -61,7 +61,6 @@
 * [Dirección MAC en la cabecera Ethernet II](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Dirección-MAC-en-la-cabecera-Ethernet)
 
 ### Redes inalámbricas (WiFi IEEE 802.11)
-* [Protocolo ALOHA](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Aloha)
 * [Redes inalámbricas (WiFi IEEE 802.11)][13]
 * [BSS (Basic Service Set)][14]
 * [ESS (Extended Service Set)][15]
@@ -88,6 +87,25 @@
 * [Pasarela (gateway)][27]
 
 ### Protocolo de Internet (IPv4)
+* [Protocolo de Internet versión 4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-Internet-versión-4)
+* [Reenvío (Forwarding)][28]
+* [Encaminamiento (Routing)][29]
+* [Cabecera IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Cabecera-IPv4)
+* [Datagrama IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Datagrama-IPv4)
+* [Fragmentación y reensamblado de datagramas](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Fragmentación-y-reensamblado-de-datagramas)
+* [Clases de direcciones IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Clases-de-direcciones-IPv4)
+* [Subredes](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Subredes)
+  * [Máscara de red](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Máscara-de-red)
+  * [Encaminamiento CIDR](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-CIDR)
+* [Encaminamiento con datagramas](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-con-datagramas)
+  * [Entrada de envío directo](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Entrada-de-envío-directo)
+  * [Entrada de envío indirecto](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Entrada-de-envío-indirecto)
+  * [Entrada por defecto](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Entrada-por-defecto)
+* [Protocolo de Resolución de Direcciones (ARP)][30]
+* [Protocolo Dinámico de Configuración de Hosts (DHCP)][31]
+* [Protocolo de Manejo de Direcciones Grupales (IGMP)][32]
+* [Protocolo de Control de Mensajes de Internet (ICMP)][33]
+
 
 ### Protocolos de encaminamiento
 
@@ -122,3 +140,9 @@
 [25]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Puentes-(Bridges)
 [26]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminador-(Router)
 [27]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Pasarela-(Gateway)
+[28]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Reenvío-(Forwarding)
+[29]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-(Routing)
+[30]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-Resolución-de-Direcciones-(ARP)
+[31]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-Dinámico-de-Configuración-de-Hosts-(DHCP)
+[32]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-Manejo-de-Direcciones-Grupales-(IGMP)
+[33]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-Control-de-Mensajes-de-Internet-(ICMP)

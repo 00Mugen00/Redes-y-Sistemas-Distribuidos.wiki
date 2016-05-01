@@ -1,3 +1,3 @@
 El modelo OSI es muy complicado, por tanto decidieron modelar una nueva arquitectura:
 
-![Torre de protocolos](http://networking.layer-x.com/pic/fig004.jpg)
+![](http://www.hardwaresecrets.com/wp-content/uploads/433_011.gif)

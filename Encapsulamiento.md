@@ -1,0 +1,2 @@
+Los mensajes están sobre una pila de protocolos.      
+Un mensaje está encapsulado sobre un protocolo de transporte, que está encapsulado por uno de red, que ewstá encapsulado por uno de acceso al medio.

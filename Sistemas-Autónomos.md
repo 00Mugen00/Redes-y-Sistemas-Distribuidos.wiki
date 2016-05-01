@@ -1,0 +1,3 @@
+Un sistema autónomo es un conjunto de redes y dispositivos de encaminamiento que están bajo una autoridad común. Tiene la misma idea que el concepto de Región visto en el encaminamiento jerárquico.
+Estos sistemas están conectados con otros sistemas formando Internet. Siempre están conectados, excepto que ocurra un fallo (~~o un gobierno obligue a cerrar las conexiones~~).
+Los encaminadores han de conocer las redes que hay dentro de su sistema ([Intradominio](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Intradominio)) y los distintos sistemas autónomos del exterior ([Interdominio](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Interdominio)).

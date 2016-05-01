@@ -1,0 +1,3 @@
+Cuando en la tabla hay una entrada sin identificador de red + máscara, estamos hablando de la entrada por defecto. Se aplica cuando la dirección IP de destino de un datagrama no tiene un identificador de red asociado en la tabla. Por tanto, todos aquellos paquetes se redirigen a un router o directamente a la red mundial de Internet. Estos paquetes son todos entrega indirecta.
+
+^ Ir a [Encaminamiento](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-con-datagramas)

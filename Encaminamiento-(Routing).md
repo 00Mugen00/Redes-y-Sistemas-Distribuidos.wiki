@@ -1,0 +1,1 @@
+Algoritmo que aplican los encaminadores (*routers*) para decidir en que puerto reenviar el paquete recibido con el objetivo de encontrar un camino desde origen al destino, intentando que sea óptimo.

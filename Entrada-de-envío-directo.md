@@ -1,0 +1,3 @@
+Cuando en la tabla, anteriormente descrita, hay una entrada cuyo siguiente salto es * o está vacío, significa que estamos en un caso de envío directo (_primera entrada_). Eso significa que el datagrama se redirige a la red que está conectada por esa interfaz y, además, el destino está en esa misma red (no tiene que hacer ningún salto).
+
+^ Ir a [Encaminamiento](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-con-datagramas)

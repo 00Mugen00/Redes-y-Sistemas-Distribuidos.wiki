@@ -33,6 +33,7 @@
 
 ## Tema 2
 ### Caracterización y servicios del nivel de enlace
+* [Capa de Enlace](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Capa-de-Enlace)
 * [Protocolo de parada y espera](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Parada-y-Espera)
 * [ACK](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/ACK)
 * [Pipeling](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Pipelining)
@@ -111,10 +112,22 @@
 * [Protocolo de Manejo de Direcciones Grupales (IGMP)][32]
 * [Protocolo de Control de Mensajes de Internet (ICMP)][33]
 
-
 ### Protocolos de encaminamiento
+* [Encaminamiento estático](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-estático)
+  * [Encaminamiento por inundación](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-por-inundación)
+  * [Encaminamiento por camino más corto](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-por-camino-más-corto)
+  * [Encaminamiento aleatorio](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-aleatorio)
+* [Encaminamiento dinánico](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-dinánico)
+  * [Encaminamiento basado en vector distancia](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-basado-en-vector-distancia)
+  * [Encaminamiento basado en el estado del enlace](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-basado-en-el-estado-del-enlace)
+* [Encaminamiento Jerárquico](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-Jerárquico)
 
 ### Protocolos de encaminamiento de Internet
+* [Sistemas Autónomos](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Sistemas-Autónomos)
+* [Intradominio](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Intradominio)
+* [Interdominio](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Interdominio)
+* [Protocolo de encaminamiento intradominio (RIP)][34]
+* [Protocolo de encaminamiento interdominio (BGP)][35]
 
 ### Next Gen IP (IPv6)
 
@@ -151,3 +164,5 @@
 [31]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-Dinámico-de-Configuración-de-Hosts-(DHCP)
 [32]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-Manejo-de-Direcciones-Grupales-(IGMP)
 [33]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-Control-de-Mensajes-de-Internet-(ICMP)
+[34]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-encaminamiento-intradominio-(RIP)
+[35]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-encaminamiento-interdominio-(BGP)

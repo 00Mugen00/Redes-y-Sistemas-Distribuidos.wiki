@@ -131,6 +131,17 @@
 * [Protocolo de encaminamiento interdominio (BGP)][35]
 
 ### Next Gen IP (IPv6)
+* [Network Address Translation (NAT)][36]
+  * [NAT: Redes privadas](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/NAT:-Redes-privadas)
+  * [Funcionamiento del NAT](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Funcionamiento-del-NAT)
+  * [Problemática alrededor de NAT](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Problemática-alrededor-de-NAT)
+  * [(Extra) Puerto](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Puerto)
+* [Protocolo de Internet IPv6](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-Internet-IPv6)
+* [Direcciones IPv6](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Direcciones-IPv6)
+* [Cabecera IPv6](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Cabecera-IPv6)
+* [Tipos de direcciones IPv6](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Tipos-de-Direcciones-IPv6)
+* [Autoconfiguración de direcciones de libre estado](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Autonconfiguración-de-direcciones-de-libre-estado)
+* [Otras funciones de IPv6](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Otras-funciones-de-IPv6)
 
 [1]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Ancho-de-Banda-(analogico)
 [2]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Frequency-Division-Multiplexing-(FDM)
@@ -167,3 +178,4 @@
 [33]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-Control-de-Mensajes-de-Internet-(ICMP)
 [34]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-encaminamiento-intradominio-(RIP)
 [35]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Protocolo-de-encaminamiento-interdominio-(BGP)
+[36]: https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Network-Address-Translation-(NAT)

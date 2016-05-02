@@ -102,7 +102,7 @@
 * [Clases de direcciones IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Clases-de-direcciones-IPv4)
 * [Subredes](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Subredes)
   * [Máscara de red](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Máscara-de-red)
-  * [Máscara de red IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Creaci%C3%B3n-de-la-m%C3%A1scara-de-red-para-las-direcciones-IPv4)
+  * [Creación de la máscara de red para las direcciones IPv4](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Creaci%C3%B3n-de-la-m%C3%A1scara-de-red-para-las-direcciones-IPv4)
   * [Encaminamiento CIDR](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-CIDR)
 * [Encaminamiento con datagramas](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Encaminamiento-con-datagramas)
   * [Entrada de envío directo](https://github.com/00Mugen00/Redes-y-Sistemas-Distribuidos/wiki/Entrada-de-envío-directo)
